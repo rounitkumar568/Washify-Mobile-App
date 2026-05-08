@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#001d32",
+                    "surface-container-highest": "#e1e2ea",
+                    "on-surface-variant": "#424752",
+                    "inverse-surface": "#2e3037",
+                    "on-primary-container": "#dae5ff",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1565c0",
+                    "surface-tint": "#005db7",
+                    "surface-bright": "#f9f9ff",
+                    "error-container": "#ffdad6",
+                    "background": "#f9f9ff",
+                    "surface-container-high": "#e7e8f0",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#a64c00",
+                    "on-tertiary-fixed-variant": "#753400",
+                    "secondary-fixed-dim": "#96ccff",
+                    "on-primary-fixed-variant": "#00468c",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed": "#cee5ff",
+                    "on-tertiary-fixed": "#321200",
+                    "primary": "#004d99",
+                    "on-secondary-container": "#00436a",
+                    "tertiary": "#813900",
+                    "surface-container": "#ecedf6",
+                    "surface": "#f9f9ff",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f2f3fb",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e1e2ea",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#ffdece",
+                    "on-surface": "#191c21",
+                    "tertiary-fixed-dim": "#ffb68c",
+                    "outline-variant": "#c2c6d4",
+                    "surface-dim": "#d8dae2",
+                    "on-secondary-fixed-variant": "#004a75",
+                    "outline": "#727783",
+                    "secondary-container": "#51b2fe",
+                    "on-background": "#191c21",
+                    "primary-fixed": "#d6e3ff",
+                    "inverse-primary": "#a9c7ff",
+                    "tertiary-fixed": "#ffdbc9",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#eff0f9",
+                    "secondary": "#00639a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xxl": "48px",
+                    "lg": "24px",
+                    "gutter": "16px",
+                    "container-padding": "20px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "base": "4px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "label-bold": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "button": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "button": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .brand-gradient {
+            background: linear-gradient(180deg, #1565c0 0%, #004d99 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface min-h-screen pb-24">
+<!-- Top AppBar (Manual Implementation following shared component logic for Transactional screen) -->
+<header class="bg-surface dark:bg-surface-dim sticky top-0 z-50 w-full flex justify-between items-center px-container-padding h-14 shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
+<button class="text-on-surface transition-transform active:scale-95">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-semibold text-[18px] text-on-surface">My Cart</h1>
+<button class="text-[#EF5350] transition-transform active:scale-95">
+<span class="material-symbols-outlined">delete_outline</span>
+</button>
+</header>
+<main class="px-container-padding pt-lg space-y-lg">
+<!-- Laundry Store Selector -->
+<section class="flex items-center justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-[36px] h-[36px] rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A clean and modern laundry shop interior with high-end industrial washing machines in a minimalist setting. Soft natural lighting illuminates the white tiled walls and organized workspace, conveying a premium and professional garment care environment. The aesthetic is crystalline and efficient, using a soft blue and white color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPO41L1KWZ58WFmdeYsz91Imml0YXhrOKBLQ-61qE7nTTtIkKhw0nPknv1RDfLdKjuUePg7siFUOSrORKL4xarN3YBKElUxQwziah9A7LmPhLM9BGt2qqHeRLGyZOs6js4LJ7EWzgJqWVbgI2N5RwcoCgZWKGIMOziQBSEXQJhRuOYog_1Oa7DvT7TqRkb6YyvUs2sdnvPT8xrRC_DyoUxgWMvOCTu_sBjR9dojpoYLAiTRLst0QEQdtvdkO4ZAzSqsLgSvCOZDDo"/>
+</div>
+<span class="font-bold text-[14px] text-on-surface">FreshClean Laundry</span>
+</div>
+<button class="text-[#0288D1] font-semibold text-[12px] hover:opacity-80 transition-opacity">Change</button>
+</section>
+<!-- Cart Items List -->
+<div class="space-y-md">
+<!-- Item Card 1 -->
+<div class="bg-surface-container-lowest rounded-[14px] p-md shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex justify-between items-start">
+<div class="space-y-xs">
+<h3 class="font-bold text-[14px] text-on-surface">Premium Wash</h3>
+<div class="inline-block px-2 py-0.5 rounded-full bg-[#E3F2FD] text-[#0288D1] text-[10px] font-bold uppercase tracking-wider">
+                        Wash &amp; Fold
+                    </div>
+<p class="text-[12px] text-outline">Per kg · Min 2kg</p>
+</div>
+<div class="flex flex-col items-end gap-sm">
+<div class="flex items-baseline gap-xs">
+<span class="font-bold text-[14px] text-[#0288D1]">₹ 49</span>
+<span class="text-[10px] text-outline">/kg</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center gap-md">
+<button class="w-7 h-7 rounded-full bg-[#F1F5F9] flex items-center justify-center text-outline active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-bold text-body-lg">2</span>
+<button class="w-7 h-7 rounded-full bg-[#0288D1] flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<span class="text-[12px] text-outline mt-1">Subtotal: ₹ 98</span>
+</div>
+</div>
+<!-- Item Card 2 (Duplicate for Visual Density) -->
+<div class="bg-surface-container-lowest rounded-[14px] p-md shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex justify-between items-start">
+<div class="space-y-xs">
+<h3 class="font-bold text-[14px] text-on-surface">Steam Press</h3>
+<div class="inline-block px-2 py-0.5 rounded-full bg-[#E3F2FD] text-[#0288D1] text-[10px] font-bold uppercase tracking-wider">
+                        Ironing
+                    </div>
+<p class="text-[12px] text-outline">Per piece</p>
+</div>
+<div class="flex flex-col items-end gap-sm">
+<div class="flex items-baseline gap-xs">
+<span class="font-bold text-[14px] text-[#0288D1]">₹ 20</span>
+<span class="text-[10px] text-outline">/pc</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center gap-md">
+<button class="w-7 h-7 rounded-full bg-[#F1F5F9] flex items-center justify-center text-outline active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-bold text-body-lg">4</span>
+<button class="w-7 h-7 rounded-full bg-[#0288D1] flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<span class="text-[12px] text-outline mt-1">Subtotal: ₹ 80</span>
+</div>
+</div>
+</div>
+<!-- Promo Code Card -->
+<div class="border-2 border-dashed border-[#0288D1] bg-[#F0F8FF] rounded-[14px] p-md flex items-center justify-between">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-[#0288D1]">sell</span>
+<span class="font-semibold text-body-sm text-on-surface">Have a promo code?</span>
+</div>
+<button class="text-[#0288D1] font-bold text-body-sm hover:underline">Apply</button>
+</div>
+<!-- Order Summary Card -->
+<div class="bg-surface-container-lowest rounded-[14px] p-md shadow-[0_4px_20px_rgba(0,0,0,0.08)] space-y-md">
+<h4 class="font-bold text-on-surface">Bill Details</h4>
+<div class="space-y-sm">
+<div class="flex justify-between text-body-sm text-on-surface-variant">
+<span>Subtotal</span>
+<span>₹ 196</span>
+</div>
+<div class="flex justify-between text-body-sm text-on-surface-variant">
+<span>Delivery</span>
+<span>₹ 30</span>
+</div>
+<div class="flex justify-between text-body-sm text-[#4CAF50]">
+<span>Promo Discount</span>
+<span>-₹ 20</span>
+</div>
+<div class="flex justify-between text-body-sm text-on-surface-variant">
+<span>Tax &amp; Fees</span>
+<span>₹ 9</span>
+</div>
+<hr class="border-[#ECEFF1] border-1"/>
+<div class="flex justify-between items-center pt-xs">
+<span class="font-bold text-on-surface">Total Amount</span>
+<span class="font-bold text-headline-sm text-on-surface">₹ 215</span>
+</div>
+</div>
+</div>
+<!-- Extra Service Toggles (Bento-style enhancement) -->
+<div class="grid grid-cols-2 gap-md">
+<div class="bg-surface-container-lowest p-md rounded-[14px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-sm">
+<span class="material-symbols-outlined text-primary">eco</span>
+<span class="text-[12px] font-bold">Eco-Friendly Wash</span>
+<span class="text-[10px] text-outline">+₹ 10/kg</span>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-[14px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] flex flex-col gap-sm">
+<span class="material-symbols-outlined text-primary">bolt</span>
+<span class="text-[12px] font-bold">Express Delivery</span>
+<span class="text-[10px] text-outline">Within 24h</span>
+</div>
+</div>
+</main>
+<!-- Bottom Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest px-container-padding pt-md pb-8 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<button class="brand-gradient w-full h-[56px] rounded-xl flex items-center justify-between px-lg text-white transition-transform active:scale-95 shadow-[0_4px_12px_rgba(0,77,153,0.3)]">
+<span class="font-bold text-button">Checkout</span>
+<div class="flex items-center gap-xs">
+<span class="text-[12px] opacity-80">Total:</span>
+<span class="font-bold text-button">₹ 215</span>
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</button>
+</div>
+</body></html>

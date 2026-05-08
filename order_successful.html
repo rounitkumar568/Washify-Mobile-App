@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Placed - LuxeWash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#001d32",
+                    "surface-container-highest": "#e1e2ea",
+                    "on-surface-variant": "#424752",
+                    "inverse-surface": "#2e3037",
+                    "on-primary-container": "#dae5ff",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#1565c0",
+                    "surface-tint": "#005db7",
+                    "surface-bright": "#f9f9ff",
+                    "error-container": "#ffdad6",
+                    "background": "#f9f9ff",
+                    "surface-container-high": "#e7e8f0",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#a64c00",
+                    "on-tertiary-fixed-variant": "#753400",
+                    "secondary-fixed-dim": "#96ccff",
+                    "on-primary-fixed-variant": "#00468c",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-fixed": "#cee5ff",
+                    "on-tertiary-fixed": "#321200",
+                    "primary": "#004d99",
+                    "on-secondary-container": "#00436a",
+                    "tertiary": "#813900",
+                    "surface-container": "#ecedf6",
+                    "surface": "#f9f9ff",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f2f3fb",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e1e2ea",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#ffdece",
+                    "on-surface": "#191c21",
+                    "tertiary-fixed-dim": "#ffb68c",
+                    "outline-variant": "#c2c6d4",
+                    "surface-dim": "#d8dae2",
+                    "on-secondary-fixed-variant": "#004a75",
+                    "outline": "#727783",
+                    "secondary-container": "#51b2fe",
+                    "on-background": "#191c21",
+                    "primary-fixed": "#d6e3ff",
+                    "inverse-primary": "#a9c7ff",
+                    "tertiary-fixed": "#ffdbc9",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#eff0f9",
+                    "secondary": "#00639a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xxl": "48px",
+                    "lg": "24px",
+                    "gutter": "16px",
+                    "container-padding": "20px",
+                    "xl": "32px",
+                    "xs": "4px",
+                    "sm": "8px",
+                    "base": "4px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "label-bold": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "button": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "button": ["16px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .brand-gradient {
+            background: linear-gradient(180deg, #00639a 0%, #004d99 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center">
+<!-- Top Confirmation Section (40% height) -->
+<section class="w-full h-[353px] bg-[#F1F8E9] flex flex-col items-center justify-center rounded-b-[40px] shadow-[0_4px_20px_rgba(0,0,0,0.04)] relative overflow-hidden">
+<!-- Abstract Water/Cleanliness Pattern Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg fill="none" height="100%" viewbox="0 0 400 400" width="100%" xmlns="http://www.w3.org/2000/svg">
+<circle class="text-primary" cx="350" cy="50" r="120" stroke="currentColor" stroke-width="2"></circle>
+<circle class="text-secondary" cx="50" cy="350" r="80" stroke="currentColor" stroke-width="2"></circle>
+</svg>
+</div>
+<!-- Checkmark Illustration -->
+<div class="relative z-10 flex items-center justify-center bg-white rounded-full p-6 shadow-[0_8px_30px_rgba(0,0,0,0.06)] scale-110">
+<div class="bg-[#4CAF50]/10 rounded-full p-4">
+<span class="material-symbols-outlined text-[64px] text-[#4CAF50]" style="font-variation-settings: 'FILL' 1;">
+                    check_circle
+                </span>
+</div>
+</div>
+</section>
+<!-- Content Canvas -->
+<main class="w-full max-w-md px-container-padding -mt-8 relative z-20">
+<!-- Order Success Card -->
+<div class="bg-surface-container-lowest rounded-xl p-lg flex flex-col items-center text-center shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-xs">
+                Order Placed! 🎉
+            </h1>
+<p class="font-body-sm text-body-sm text-outline mb-md">
+                Your laundry is scheduled for pickup
+            </p>
+<!-- Order ID Chip -->
+<div class="bg-surface-container-high px-md py-xs rounded-full mb-lg border border-outline-variant/10">
+<span class="font-label-bold text-label-bold text-primary">#WF-20482</span>
+</div>
+<!-- Info Pills Bento Grid -->
+<div class="w-full grid grid-cols-1 gap-sm mb-xl">
+<!-- Pickup Pill -->
+<div class="flex items-center gap-md p-md bg-surface-container-low rounded-xl border border-transparent hover:border-primary-container/20 transition-all">
+<div class="w-10 h-10 rounded-full bg-secondary-container/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<div class="text-left">
+<p class="font-label-bold text-[10px] uppercase tracking-wider text-outline">Pickup Time</p>
+<p class="font-body-lg text-body-lg text-on-surface font-semibold">Today, 4:00 PM - 6:00 PM</p>
+</div>
+</div>
+<!-- Laundry Name Pill -->
+<div class="flex items-center gap-md p-md bg-surface-container-low rounded-xl border border-transparent hover:border-primary-container/20 transition-all">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">local_laundry_service</span>
+</div>
+<div class="text-left">
+<p class="font-label-bold text-[10px] uppercase tracking-wider text-outline">Laundry Service</p>
+<p class="font-body-lg text-body-lg text-on-surface font-semibold">LuxeWash Premium Center</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full flex flex-col gap-md">
+<button class="w-full h-14 brand-gradient text-on-primary font-button text-button rounded-xl shadow-lg active:scale-[0.98] transition-transform flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined">track_changes</span>
+                    Track My Order
+                </button>
+<button class="w-full h-14 border border-outline-variant text-primary font-button text-button rounded-xl hover:bg-primary-fixed/20 active:scale-[0.98] transition-all">
+                    Back to Home
+                </button>
+</div>
+</div>
+<!-- Decorative Progress Visualizer -->
+<div class="mt-xl px-md">
+<div class="flex justify-between items-center relative">
+<!-- Line background -->
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-surface-container-highest -translate-y-1/2 z-0"></div>
+<!-- Line active -->
+<div class="absolute top-1/2 left-0 w-[15%] h-[2px] brand-gradient -translate-y-1/2 z-0"></div>
+<!-- Steps -->
+<div class="relative z-10 flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full brand-gradient flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-label-bold text-[10px] text-primary">Placed</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">delivery_dining</span>
+</div>
+<span class="font-label-bold text-[10px] text-outline">Pickup</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">opacity</span>
+</div>
+<span class="font-label-bold text-[10px] text-outline">Cleaning</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-xs">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+</div>
+<span class="font-label-bold text-[10px] text-outline">Delivered</span>
+</div>
+</div>
+</div>
+<!-- Footer Visual -->
+<div class="mt-xxl text-center pb-xl">
+<img alt="Premium laundry service atmosphere" class="w-full h-32 object-cover rounded-xl opacity-40 grayscale" data-alt="A cinematic, high-end photography shot of freshly folded crisp white linens in a bright, sunlit minimalist laundry studio. The scene exudes a sense of premium garment care and absolute cleanliness, with soft morning light filtering through large windows. The overall aesthetic is calm and professional, aligning with a luxury concierge laundry service brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIy1GbC1ureQKVmpzDri0yMLVySVhjuD_iR--UetrZh5FTjcs0fKIy4JkdQ8PXnhlQ8M3SHzb3RnkhANmglG1O8RBxQl4vToIQq4YxyNMxGiYJo_olAh-UCORTwXrPpnl0aNK5PRjFym4Mx-3L-yIL8IT_oX6utJqCdeHKfLN9xSeG_sMJz6AMz5O7KRN0QHKStqhRryIRnhTgqCAMrjA0Y6vWNQZvNTH1TaSYcyh47AGkxCu-x2ZUG4PGorxAEUQ9ZQuSpkRY6N4"/>
+</div>
+</main>
+</body></html>
